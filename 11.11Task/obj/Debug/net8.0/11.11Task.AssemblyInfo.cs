@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("11.11Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95de48c8624fd89a51eed437e29681fd11a412a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("11.11Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("11.11Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

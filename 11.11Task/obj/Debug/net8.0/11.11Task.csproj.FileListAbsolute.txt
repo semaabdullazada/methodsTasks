@@ -14,3 +14,4 @@ C:\Users\HP\Desktop\methods\tasks\11.11Task\obj\Debug\net8.0\11.11Task.pdb
 C:\Users\HP\Desktop\methods\tasks\11.11Task\obj\Debug\net8.0\11.11Task.genruntimeconfig.cache
 C:\Users\HP\Desktop\methods\tasks\11.11Task\obj\Debug\net8.0\ref\11.11Task.dll
 C:\Users\HP\Desktop\methods\tasks\11.11Task\obj\Debug\net8.0\11.11Task.csproj.Up2Date
+C:\Users\HP\Desktop\methods\tasks\11.11Task\obj\Debug\net8.0\11.11Task.sourcelink.json
